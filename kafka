@@ -1,0 +1,15 @@
+Partition
+
+Physical split of topic for scalability & parallelism
+
+Offset
+
+Sequential index of message inside partition
+
+Guarantee
+Ordering only inside same partition
+
+
+👉 Partition = where
+👉 Offset = which number
+
